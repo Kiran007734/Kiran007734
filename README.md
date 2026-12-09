@@ -7,9 +7,9 @@
   GitHub-safe HTML only. It has no custom CSS, JavaScript, or animated local SVG.
 -->
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:020604,50:06200D,100:0B3D18&height=150&section=header&text=KIRAN%20RAJ%20M&fontColor=39FF14&fontSize=48&fontAlignY=52&desc=AI%20%26%20DATA%20SCIENCE%20%7C%20FULL-STACK%20DEVELOPMENT&descAlignY=76&descSize=14" width="100%" alt="Kiran Raj M — AI and Data Science, Full-Stack Development" />
-</p>
+<h1 align="center"><code>&gt; KIRAN RAJ M</code></h1>
+
+<p align="center"><code>AI &amp; DATA SCIENCE &nbsp;|&nbsp; FULL-STACK DEVELOPMENT</code></p>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2800&pause=900&color=39FF14&center=true&vCenter=true&width=820&lines=%3E+AI+%26+DATA+SCIENCE+UNDERGRADUATE%3B%3E+BUILDING+INTELLIGENT+%26+USEFUL+SOFTWARE%3B%3E+WELCOME+TO+MY+GITHUB&cursor=true" alt="Animated terminal introduction" />
@@ -40,7 +40,7 @@ AI / ML · full-stack development · Python · backend engineering
 ## `02 / TERMINAL PORTRAIT`
 
 <p align="center">
-  <img src="./assets/terminal-portrait.png" width="220" alt="Green dot-matrix terminal portrait of Kiran Raj M" />
+  <img src="./assets/terminal-portrait-animated.gif" width="220" alt="Green dot-matrix terminal portrait of Kiran Raj M" />
 </p>
 
 <p align="center">
@@ -88,11 +88,11 @@ A synthetic-data prototype for technical-institution approval workflows, complia
 
 > Independent prototype — not connected to AICTE or an official approval system.
 
-### [FODSE Website](https://github.com/Kiran007734/Fodse_website)
+### [FRAUDSHIELD](https://github.com/Kiran007734/Fraudshield)
 
-A Next.js website for the FODSE club.
+An AI-powered banking fraud prevention platform exploring behavioural analysis, device intelligence, trust scoring and graph-based fraud detection to identify suspicious transactions.
 
-`TypeScript` · `Next.js` · `React`
+`TypeScript` · `AI/ML` · `Fraud Detection` · `Risk Analysis`
 
 ## `06 / GITHUB ACTIVITY`
 
@@ -115,11 +115,31 @@ GitHub's own profile page is the source of truth for live contributions and publ
 
 ## `08 / CONNECT`
 
-<p align="center">
-  <a href="https://github.com/Kiran007734">
-    <img src="https://img.shields.io/badge/GitHub-050805?style=for-the-badge&logo=github&logoColor=39FF14" alt="GitHub" />
-  </a>
-</p>
+## `08 / CONNECT`
+
+<div align="center">
+
+<a href="https://github.com/Kiran007734">
+  <img src="https://img.shields.io/badge/GitHub-Kiran007734-39FF14?style=for-the-badge&logo=github&logoColor=39FF14&labelColor=050805" alt="GitHub"/>
+</a>
+
+<a href="https://www.instagram.com/kiran__archer/">
+  <img src="https://img.shields.io/badge/Instagram-kiran__archer-E4405F?style=for-the-badge&logo=instagram&logoColor=white&labelColor=050805" alt="Instagram"/>
+</a>
+
+<a href="https://www.linkedin.com/in/kiran-raj-9410443ba/">
+  <img src="https://img.shields.io/badge/LinkedIn-Kiran_Raj-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=050805" alt="LinkedIn"/>
+</a>
+
+<a href="mailto:kiranrajxarcher.200@gmail.com">
+  <img src="https://img.shields.io/badge/Gmail-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=050805" alt="Email"/>
+</a>
+
+<a href="tel:+919445438297">
+  <img src="https://img.shields.io/badge/Phone-9445438297-39FF14?style=for-the-badge&logo=phone&logoColor=39FF14&labelColor=050805" alt="Phone"/>
+</a>
+
+</div>
 
 ## `09 / SESSION END`
 
