@@ -59,23 +59,44 @@ I'm interested in engineering intelligent applications, developing full-stack sy
 - Learning frontend, backend, APIs and databases.
 - Improving my software engineering and problem-solving skills.
 
-```python
-class Developer:
-    name = "Kiran Raj M"
-    degree = "B.Tech"
-    specialization = "Artificial Intelligence and Data Science"
-    college = "Sri Venkateswara College of Engineering"
+<div align="center">
 
-    interests = [
-        "Artificial Intelligence",
-        "Machine Learning",
-        "Full-Stack Development",
-        "Backend Engineering",
-        "Software Engineering",
-    ]
+<table width="100%">
+<tr>
+<td align="center" width="33%">
+<strong>01 / FOCUS</strong><br/>
+<code>AI / ML</code>
+</td>
+<td align="center" width="33%">
+<strong>02 / DEVELOPMENT</strong><br/>
+<code>FULL-STACK</code>
+</td>
+<td align="center" width="33%">
+<strong>03 / ENGINEERING</strong><br/>
+<code>BACKEND</code>
+</td>
+</tr>
+<tr>
+<td align="center">
+<strong>04 / LANGUAGES</strong><br/>
+<code>PYTHON · C++</code>
+</td>
+<td align="center">
+<strong>05 / DATA</strong><br/>
+<code>SQL · NoSQL</code>
+</td>
+<td align="center">
+<strong>06 / STATUS</strong><br/>
+<code>BUILDING</code>
+</td>
+</tr>
+</table>
 
-    current_mode = "BUILDING"
-```
+<br/>
+
+<code>root@kiran:~$ ./keep_building.sh</code>
+
+</div>
 
 ## `02 / EDUCATION & CAMPUS`
 
