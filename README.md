@@ -1,56 +1,69 @@
-&#x20;\<div align="center">
+ <!--
+GitHub Profile README — Kiran Raj M
+Repository: Kiran007734/Kiran007734
+Portrait: terminal-portrait-animated.gif (repository root)
+-->
 
-\<!-- ═══════════════ TERMINAL HERO ═══════════════ -->
+<div align="center">
 
-\<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=23&duration=2500&pause=800&color=39FF14&center=true&vCenter=true&width=850&lines=%3E+INITIALIZING+KIRAN.RAJ.M...;%3E+AI+%26+DATA+SCIENCE+UNDERGRADUATE;%3E+BUILDING+INTELLIGENT+SYSTEMS;%3E+FULL-STACK+%7C+AI%2FML+%7C+SOFTWARE+ENGINEERING;%3E+WELCOME+TO+MY+DIGITAL+WORKSPACE](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=700\&size=23\&duration=2500\&pause=800\&color=39FF14\&center=true\&vCenter=true\&width=850\&lines=%3E+INITIALIZING+KIRAN.RAJ.M...;%3E+AI+%26+DATA+SCIENCE+UNDERGRADUATE;%3E+BUILDING+INTELLIGENT+SYSTEMS;%3E+FULL-STACK+%7C+AI%2FML+%7C+SOFTWARE+ENGINEERING;%3E+WELCOME+TO+MY+DIGITAL+WORKSPACE)." alt="Animated terminal introduction"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2500&pause=800&color=39FF14&center=true&vCenter=true&width=850&lines=%3E+INITIALIZING+KIRAN.RAJ.M...;%3E+AI+%26+DATA+SCIENCE+UNDERGRADUATE;%3E+BUILDING+INTELLIGENT+SYSTEMS;%3E+FULL-STACK+%7C+AI%2FML+%7C+SOFTWARE+ENGINEERING;%3E+WELCOME+TO+MY+GITHUB." alt="Animated terminal introduction"/>
 
-\<img width="100%" src="[https://capsule-render.vercel.app/api?type=venom&color=0:020604,35:05200C,70:0B3D18,100:020604&height=220&section=header&text=KIRAN%20RAJ%20M&fontSize=58&fontColor=39FF14&animation=fadeIn&fontAlignY=43&desc=ARTIFICIAL%20INTELLIGENCE%20%7C%20FULL-STACK%20DEVELOPMENT&descSize=15&descAlignY=64](https://capsule-render.vercel.app/api?type=venom\&color=0:020604,35:05200C,70:0B3D18,100:020604\&height=220\&section=header\&text=KIRAN%20RAJ%20M\&fontSize=58\&fontColor=39FF14\&animation=fadeIn\&fontAlignY=43\&desc=ARTIFICIAL%20INTELLIGENCE%20%7C%20FULL-STACK%20DEVELOPMENT\&descSize=15\&descAlignY=64)" alt="Kiran Raj M neon terminal banner"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&color=0:020604,35:05200C,70:0B3D18,100:020604&height=210&section=header&text=KIRAN%20RAJ%20M&fontSize=56&fontColor=39FF14&animation=fadeIn&fontAlignY=43&desc=ARTIFICIAL%20INTELLIGENCE%20%7C%20FULL-STACK%20DEVELOPMENT&descSize=14&descAlignY=65" alt="Kiran Raj M neon terminal banner"/>
 
-\<br/>
+<br/>
 
-\<img src="[https://img.shields.io/badge/AI%20%26%20DATA%20SCIENCE-UNDERGRADUATE-39FF14?style=for-the-badge&labelColor=050805](https://img.shields.io/badge/AI%20%26%20DATA%20SCIENCE-UNDERGRADUATE-39FF14?style=for-the-badge\&labelColor=050805)"/> \<img src="[https://img.shields.io/badge/SVCE-CLASS%20OF%202029-00D9FF?style=for-the-badge&labelColor=050805](https://img.shields.io/badge/SVCE-CLASS%20OF%202029-00D9FF?style=for-the-badge\&labelColor=050805)"/> \<img src="[https://img.shields.io/badge/STATUS-BUILDING%20%26%20LEARNING-39FF14?style=for-the-badge&labelColor=050805](https://img.shields.io/badge/STATUS-BUILDING%20%26%20LEARNING-39FF14?style=for-the-badge\&labelColor=050805)"/>
+<img src="https://img.shields.io/badge/AI%20%26%20DATA%20SCIENCE-UNDERGRADUATE-39FF14?style=for-the-badge&labelColor=050805" alt="AI and Data Science"/>
+<img src="https://img.shields.io/badge/SVCE-ARTIFICIAL%20INTELLIGENCE-00D9FF?style=for-the-badge&labelColor=050805" alt="SVCE"/>
+<img src="https://img.shields.io/badge/STATUS-BUILDING%20%26%20LEARNING-39FF14?style=for-the-badge&labelColor=050805" alt="Building and learning"/>
 
-\<br/>\<br/>
+</div>
 
 ```text
 ┌──────────────────────────────────────────────────────────────────────┐
+│  kiran@github:~$ ./initialize_profile.sh                             │
 │                                                                      │
-│   root@kiran:~$ ./initialize_profile.sh                              │
+│  IDENTITY       KIRAN RAJ M                                          │
+│  EDUCATION      B.Tech — Artificial Intelligence & Data Science      │
+│  INSTITUTION    Sri Venkateswara College of Engineering (SVCE)       │
+│  LOCATION       Tamil Nadu, India                                    │
+│  INTERESTS      AI/ML · Full-Stack · Backend · Software Engineering  │
 │                                                                      │
-│   IDENTITY       KIRAN RAJ M                                         │
-│   EDUCATION      B.Tech Artificial Intelligence & Data Science       │
-│   INSTITUTION    Sri Venkateswara College of Engineering             │
-│   LOCATION       Tamil Nadu, India                                   │
-│   INTERESTS      AI/ML · Full-Stack · Backend · Software Engineering │
-│                                                                      │
-│   [ SYSTEM INITIALIZED ]                         [ ACCESS GRANTED ]   │
-│                                                                      │
+│  [ SYSTEM INITIALIZED ]                          [ ACCESS GRANTED ]  │
 └──────────────────────────────────────────────────────────────────────┘
 ```
 
-\<a href="[https://github.com/Kiran007734](https://github.com/Kiran007734)"> \<img src="[https://img.shields.io/badge/GITHUB-KIRAN007734-39FF14?style=for-the-badge&logo=github&logoColor=39FF14&labelColor=050805](https://img.shields.io/badge/GITHUB-KIRAN007734-39FF14?style=for-the-badge\&logo=github\&logoColor=39FF14\&labelColor=050805)"/> \</a> \<a href="[https://www.linkedin.com/in/kiran-raj-9410443ba/](https://www.linkedin.com/in/kiran-raj-9410443ba/)"> \<img src="[https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=050805](https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white\&labelColor=050805)"/> \</a> \<a href="[https://www.instagram.com/kiran__archer/](https://www.instagram.com/kiran__archer/)"> \<img src="[https://img.shields.io/badge/INSTAGRAM-FOLLOW-E4405F?style=for-the-badge&logo=instagram&logoColor=white&labelColor=050805](https://img.shields.io/badge/INSTAGRAM-FOLLOW-E4405F?style=for-the-badge\&logo=instagram\&logoColor=white\&labelColor=050805)"/> \</a>
+<div align="center">
 
-\</div>
+<a href="https://github.com/Kiran007734">
+<img src="https://img.shields.io/badge/GITHUB-KIRAN007734-39FF14?style=for-the-badge&logo=github&logoColor=39FF14&labelColor=050805" alt="GitHub"/>
+</a>
+<a href="https://www.linkedin.com/in/kiran-raj-9410443ba/">
+<img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=050805" alt="LinkedIn"/>
+</a>
+<a href="https://www.instagram.com/kiran__archer/">
+<img src="https://img.shields.io/badge/INSTAGRAM-FOLLOW-E4405F?style=for-the-badge&logo=instagram&logoColor=white&labelColor=050805" alt="Instagram"/>
+</a>
+
+</div>
 
 ---
 
 ## `01 / WHO AM I`
 
-I'm **Kiran Raj M**, a second-year B.Tech undergraduate specializing in **Artificial Intelligence and Data Science** at Sri Venkateswara College of Engineering.
+I'm **Kiran Raj M**, a second-year B.Tech undergraduate specializing in **Artificial Intelligence and Data Science** at **Sri Venkateswara College of Engineering (SVCE)**.
 
-I'm passionate about engineering intelligent applications, developing full-stack systems, exploring machine learning and turning technical ideas into practical products.
+I'm interested in engineering intelligent applications, developing full-stack systems, exploring machine learning, and turning technical ideas into practical software.
 
-My approach is simple:
-
-- Build things that solve real problems.
-- Understand the engineering behind the interface.
-- Explore AI beyond just using APIs.
-- Keep learning, experimenting and improving.
+- Building projects that solve practical problems.
+- Exploring AI/ML and data-driven applications.
+- Learning frontend, backend, APIs and databases.
+- Improving my software engineering and problem-solving skills.
 
 ```python
 class Developer:
     name = "Kiran Raj M"
-    education = "B.Tech Artificial Intelligence & Data Science"
+    degree = "B.Tech"
+    specialization = "Artificial Intelligence and Data Science"
     college = "Sri Venkateswara College of Engineering"
 
     interests = [
@@ -58,49 +71,42 @@ class Developer:
         "Machine Learning",
         "Full-Stack Development",
         "Backend Engineering",
-        "Software Architecture"
+        "Software Engineering",
     ]
 
     current_mode = "BUILDING"
 ```
 
-## `02 / EDUCATION & ACADEMIC PROFILE`
+## `02 / EDUCATION & CAMPUS`
 
-\<div align="center">
-
-| Academic Detail | Information                                    |
-| :-------------- | :--------------------------------------------- |
-| Degree          | B.Tech                                         |
-| Specialization  | Artificial Intelligence and Data Science       |
-| Year            | Second Year                                    |
-| Institution     | Sri Venkateswara College of Engineering (SVCE) |
-| Department      | Artificial Intelligence and Data Science       |
-| Academic Status | Undergraduate                                  |
-
-\</div>
+| Detail | Information |
+|:--|:--|
+| Degree | B.Tech |
+| Specialization | Artificial Intelligence and Data Science |
+| Current year | Second Year |
+| Institution | Sri Venkateswara College of Engineering (SVCE) |
+| Location | Sriperumbudur, Tamil Nadu, India |
 
 **Campus involvement**
 
-- Technical Executive — FODSE (Forum for Economic Studies by Engineers).
-- Techie — Marketing and Communications Club (MCC).
-
-Interested in collaborating on technical projects, participating in hackathons and developing solutions that combine AI with practical software engineering.
+- **Technical Executive** — FODSE (Forum for Economic Studies by Engineers).
+- **Techie** — Marketing and Communications Club (MCC).
 
 ## `03 / TERMINAL VISUAL SYSTEM`
 
-\<div align="center">
+<div align="center">
 
-\<img src="./terminal-portrait-animated.gif" width="440" alt="Kiran Raj M — animated neon terminal portrait"/>
+<img src="./terminal-portrait-animated.gif" width="440" alt="Kiran Raj M — animated terminal portrait"/>
 
-\<br/>
+<br/>
 
-\<img src="[https://img.shields.io/badge/VISUAL_SYSTEMS-SUBJECT_SCAN-39FF14?style=flat-square&labelColor=050805](https://img.shields.io/badge/VISUAL_SYSTEMS-SUBJECT_SCAN-39FF14?style=flat-square\&labelColor=050805)"/>
-\<img src="[https://img.shields.io/badge/RENDER_MODE-ANIMATED-00D9FF?style=flat-square&labelColor=050805](https://img.shields.io/badge/RENDER_MODE-ANIMATED-00D9FF?style=flat-square\&labelColor=050805)"/>
-\<img src="[https://img.shields.io/badge/SIGNAL-LOCKED-39FF14?style=flat-square&labelColor=050805](https://img.shields.io/badge/SIGNAL-LOCKED-39FF14?style=flat-square\&labelColor=050805)"/>
+<img src="https://img.shields.io/badge/VISUAL_SYSTEMS-SUBJECT_SCAN-39FF14?style=flat-square&labelColor=050805" alt="Visual systems"/>
+<img src="https://img.shields.io/badge/RENDER_MODE-ANIMATED-00D9FF?style=flat-square&labelColor=050805" alt="Animated render"/>
+<img src="https://img.shields.io/badge/SIGNAL-LOCKED-39FF14?style=flat-square&labelColor=050805" alt="Signal locked"/>
 
-\<sub>IDENTITY VERIFIED // TERMINAL VISUALIZATION ONLINE\</sub>
+<sub>IDENTITY VERIFIED // TERMINAL VISUALIZATION ONLINE</sub>
 
-\</div>
+</div>
 
 ## `04 / CURRENT OPERATIONS`
 
@@ -126,188 +132,166 @@ Interested in collaborating on technical projects, participating in hackathons a
 
 ## `05 / TECHNOLOGY ARSENAL`
 
-\<div align="center">
+<p align="center"><strong>PROGRAMMING LANGUAGES</strong></p>
 
-**PROGRAMMING LANGUAGES**
+<p align="center">
+<img src="https://skillicons.dev/icons?i=python,cpp,js,ts&theme=dark" alt="Python C++ JavaScript TypeScript"/>
+</p>
 
-\<img src="[https://skillicons.dev/icons?i=python,cpp,js,ts&theme=dark](https://skillicons.dev/icons?i=python,cpp,js,ts\&theme=dark)" alt="Python C++ JavaScript TypeScript"/>
+<p align="center"><strong>FRONTEND ENGINEERING</strong></p>
 
-**FRONTEND ENGINEERING**
+<p align="center">
+<img src="https://skillicons.dev/icons?i=html,css,react,tailwind&theme=dark" alt="HTML CSS React Tailwind"/>
+</p>
 
-\<img src="[https://skillicons.dev/icons?i=html,css,react,tailwind,nextjs&theme=dark](https://skillicons.dev/icons?i=html,css,react,tailwind,nextjs\&theme=dark)" alt="HTML CSS React Tailwind Next.js"/>
+<p align="center"><strong>BACKEND & DATABASES</strong></p>
 
-**BACKEND & DATABASES**
+<p align="center">
+<img src="https://skillicons.dev/icons?i=fastapi,postgres,redis,neo4j&theme=dark" alt="FastAPI PostgreSQL Redis Neo4j"/>
+</p>
 
-\<img src="[https://skillicons.dev/icons?i=fastapi,postgres,redis,neo4j&theme=dark](https://skillicons.dev/icons?i=fastapi,postgres,redis,neo4j\&theme=dark)" alt="FastAPI PostgreSQL Redis Neo4j"/>
+<p align="center"><strong>AI / MACHINE LEARNING</strong></p>
 
-**AI / MACHINE LEARNING**
+<p align="center">
+<img src="https://skillicons.dev/icons?i=tensorflow,sklearn&theme=dark" alt="TensorFlow scikit-learn"/>
+</p>
 
-\<img src="[https://skillicons.dev/icons?i=tensorflow,sklearn,pytorch&theme=dark](https://skillicons.dev/icons?i=tensorflow,sklearn,pytorch\&theme=dark)" alt="TensorFlow scikit-learn PyTorch"/>
+**Additional technologies and concepts**
 
-**DEVELOPER TOOLS**
+| Domain | Technologies / Concepts |
+|:--|:--|
+| Data Science | NumPy, Pandas |
+| Machine Learning | Random Forest, LSTM, Sentence Transformers |
+| Backend | FastAPI, asyncio, HTTPX |
+| Databases | PostgreSQL, Redis Streams, Neo4j |
+| AI Ecosystem | LangChain, Ollama, Hugging Face |
+| Tools | Git, GitHub, Vercel |
 
-\<img src="[https://skillicons.dev/icons?i=git,github,vscode,vercel,docker&theme=dark](https://skillicons.dev/icons?i=git,github,vscode,vercel,docker\&theme=dark)" alt="Git GitHub VS Code Vercel Docker"/>
-
-\</div>
-
-### Additional technical interests
-
-| Domain           | Technologies / Concepts                         |
-| :--------------- | :---------------------------------------------- |
-| Data Science     | NumPy, Pandas, scikit-learn                     |
-| Machine Learning | Random Forest, LSTM, Sentence Transformers      |
-| Backend          | FastAPI, asyncio, HTTPX                         |
-| Databases        | PostgreSQL, Redis Streams, Neo4j                |
-| AI Ecosystem     | LangChain, Ollama, Hugging Face                 |
-| Deployment       | Vercel, API deployment, application integration |
-
-\<sub>Technologies listed represent a combination of hands-on use and ongoing exploration, not equal levels of proficiency.\</sub>
+<sub>This list combines technologies I've used and topics I'm exploring. It does not imply equal proficiency in every item.</sub>
 
 ## `06 / FEATURED PROJECTS`
 
-**01 — RETINA-NEXUS**
+### 01 — [RETINA-NEXUS](https://github.com/Kiran007734/retina_nexus)
 
-\<a href="[https://github.com/Kiran007734/retina_nexus](https://github.com/Kiran007734/retina_nexus)">
-\<img src="[https://img.shields.io/badge/EXPLORE-RETINA--NEXUS-39FF14?style=for-the-badge&labelColor=050805](https://img.shields.io/badge/EXPLORE-RETINA--NEXUS-39FF14?style=for-the-badge\&labelColor=050805)"/>
-\</a>
-
-An explainable diabetic-retinopathy screening prototype with image trust assessment, classification, evidence, uncertainty analysis and human-review boundaries.
+An explainable diabetic-retinopathy screening prototype exploring image trust assessment, classification, evidence, uncertainty analysis and human-review boundaries.
 
 `Python` `FastAPI` `React` `PostgreSQL` `Explainable AI`
 
-\<sub>Research / prototype project. Not clinically validated or intended to replace medical professionals.\</sub>
+<sub>Prototype only — not clinically validated and not intended to replace medical professionals.</sub>
 
 ---
 
-**02 — CODEPULSE**
+### 02 — [CODEPULSE](https://github.com/Kiran007734/Codepulsev3)
 
-\<a href="[https://github.com/Kiran007734/Codepulsev3](https://github.com/Kiran007734/Codepulsev3)">
-\<img src="[https://img.shields.io/badge/EXPLORE-CODEPULSE-39FF14?style=for-the-badge&labelColor=050805](https://img.shields.io/badge/EXPLORE-CODEPULSE-39FF14?style=for-the-badge\&labelColor=050805)"/>
-\</a>
-
-An AI-powered developer-intelligence concept exploring repository analytics, developer-impact scoring, requirement-to-commit mapping and knowledge-risk detection.
+A developer-intelligence project exploring repository analytics, developer-impact scoring, requirement-to-commit mapping and knowledge-risk detection.
 
 `JavaScript` `React` `FastAPI` `scikit-learn`
 
 ---
 
-**03 — FLOWTRACK | SIH 2026**
-
-\<a href="[https://github.com/Kiran007734/flowtrack-sih-26](https://github.com/Kiran007734/flowtrack-sih-26)">
-\<img src="[https://img.shields.io/badge/EXPLORE-FLOWTRACK-39FF14?style=for-the-badge&labelColor=050805](https://img.shields.io/badge/EXPLORE-FLOWTRACK-39FF14?style=for-the-badge\&labelColor=050805)"/>
-\</a>
+### 03 — [FLOWTRACK | SIH 2026](https://github.com/Kiran007734/flowtrack-sih-26)
 
 An integrated workflow automation prototype for technical-institution approval processes, compliance monitoring and alert management.
 
 `Python` `FastAPI` `React` `PostgreSQL` `Redis` `Celery`
 
-\<sub>Independent project prototype, not an official AICTE service.\</sub>
+<sub>Independent project prototype — not an official AICTE service.</sub>
 
 ---
 
-**04 — FRAUDSHIELD**
-
-\<a href="[https://github.com/Kiran007734/Fraudshield](https://github.com/Kiran007734/Fraudshield)">
-\<img src="[https://img.shields.io/badge/EXPLORE-FRAUDSHIELD-39FF14?style=for-the-badge&labelColor=050805](https://img.shields.io/badge/EXPLORE-FRAUDSHIELD-39FF14?style=for-the-badge\&labelColor=050805)"/>
-\</a>
+### 04 — [FRAUDSHIELD](https://github.com/Kiran007734/Fraudshield)
 
 An AI-assisted banking fraud prevention project exploring behavioural analysis, device intelligence, trust scoring and graph-based risk detection.
 
 `TypeScript` `AI/ML` `Fraud Detection` `Risk Analysis`
 
----
+## `07 / MORE BUILDS`
 
-## `07 / OTHER BUILDS`
+| Repository | Area |
+|:--|:--|
+| [MCC Website](https://github.com/Kiran007734/mcc_website) | Web Development |
+| [FODSE Website](https://github.com/Kiran007734/Fodse_website) | Web Development |
+| [Profile Card](https://github.com/Kiran007734/profile_card) | Frontend Development |
+| [Students Records](https://github.com/Kiran007734/Students_records) | Application Development |
+| [Treasury Management Platform](https://github.com/Kiran007734/Treasury_management_platform) | Full-Stack Development |
+| [TodoList FORESE](https://github.com/Kiran007734/todolist-forese) | JavaScript Application |
 
-More projects and experiments:
+<div align="center">
 
-| Repository                                                                         | Category                |
-| :--------------------------------------------------------------------------------- | :---------------------- |
-| [MCC Website](https://github.com/Kiran007734/mcc_website)                          | Web Development         |
-| [FODSE Website](https://github.com/Kiran007734/Fodse_website)                      | Web Development         |
-| [Profile Card](https://github.com/Kiran007734/profile_card)                        | Frontend Development    |
-| [Students Records](https://github.com/Kiran007734/Students_records)                | Application Development |
-| [Treasury Management](https://github.com/Kiran007734/Treasury_management_platform) | Full-Stack / Governance |
-| [TodoList FORESE](https://github.com/Kiran007734/todolist-forese)                  | JavaScript Application  |
+<a href="https://github.com/Kiran007734?tab=repositories">
+<img src="https://img.shields.io/badge/VIEW_ALL_REPOSITORIES-39FF14?style=for-the-badge&logo=github&logoColor=39FF14&labelColor=050805" alt="View all repositories"/>
+</a>
 
-\<div align="center">
-
-\<a href="[https://github.com/Kiran007734?tab=repositories](https://github.com/Kiran007734?tab=repositories)">
-\<img src="[https://img.shields.io/badge/VIEW_ALL_REPOSITORIES-39FF14?style=for-the-badge&logo=github&logoColor=39FF14&labelColor=050805](https://img.shields.io/badge/VIEW_ALL_REPOSITORIES-39FF14?style=for-the-badge\&logo=github\&logoColor=39FF14\&labelColor=050805)"/>
-\</a>
-
-\</div>
+</div>
 
 ## `08 / GITHUB ANALYTICS`
 
-\<div align="center">
+<div align="center">
 
-\<img width="96%" src="[https://github-readme-activity-graph.vercel.app/graph?username=Kiran007734&bg_color=050805&color=39FF14&line=39FF14&point=ADFF2F&area=true&area_color=0B3D18&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=Kiran007734\&bg_color=050805\&color=39FF14\&line=39FF14\&point=ADFF2F\&area=true\&area_color=0B3D18\&hide_border=true)" alt="GitHub contribution activity graph"/>
+<img width="96%" src="https://github-readme-activity-graph.vercel.app/graph?username=Kiran007734&bg_color=050805&color=39FF14&line=39FF14&point=ADFF2F&area=true&area_color=0B3D18&hide_border=true" alt="GitHub contribution activity graph"/>
 
-\<br/>\<br/>
+<br/><br/>
 
-\<img height="170" src="[https://github-readme-stats.vercel.app/api?username=Kiran007734&show_icons=true&hide_border=true&bg_color=050805&title_color=39FF14&text_color=C9D1D9&icon_color=39FF14&rank_icon=github](https://github-readme-stats.vercel.app/api?username=Kiran007734\&show_icons=true\&hide_border=true\&bg_color=050805\&title_color=39FF14\&text_color=C9D1D9\&icon_color=39FF14\&rank_icon=github)" alt="GitHub statistics"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=Kiran007734&show_icons=true&hide_border=true&bg_color=050805&title_color=39FF14&text_color=C9D1D9&icon_color=39FF14&rank_icon=github" alt="GitHub statistics"/>
 
-\<img height="170" src="[https://github-readme-streak-stats.demolab.com?user=Kiran007734&hide_border=true&background=050805&ring=39FF14&fire=ADFF2F&currStreakLabel=39FF14&sideLabels=C9D1D9&dates=8B949E&currStreakNum=FFFFFF&sideNums=FFFFFF](https://github-readme-streak-stats.demolab.com?user=Kiran007734\&hide_border=true\&background=050805\&ring=39FF14\&fire=ADFF2F\&currStreakLabel=39FF14\&sideLabels=C9D1D9\&dates=8B949E\&currStreakNum=FFFFFF\&sideNums=FFFFFF)" alt="GitHub contribution streak"/>
+<img height="170" src="https://github-readme-streak-stats.demolab.com?user=Kiran007734&hide_border=true&background=050805&ring=39FF14&fire=ADFF2F&currStreakLabel=39FF14&sideLabels=C9D1D9&dates=8B949E&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="GitHub contribution streak"/>
 
-\<br/>
+<br/>
 
-\<img src="[https://komarev.com/ghpvc/?username=Kiran007734&style=for-the-badge&color=39FF14&label=PROFILE+VISITORS](https://komarev.com/ghpvc/?username=Kiran007734\&style=for-the-badge\&color=39FF14\&label=PROFILE+VISITORS)" alt="Profile visitor counter"/>
+<img src="https://komarev.com/ghpvc/?username=Kiran007734&style=for-the-badge&color=39FF14&label=PROFILE+VISITORS" alt="Profile visitor counter"/>
 
-\</div>
+</div>
 
-\<sub>Third-party statistics and contribution visualizations may have delays, rate limits or availability issues. GitHub itself remains the authoritative source.\</sub>
+<sub>Statistics and activity cards are generated by third-party services and may be delayed, rate-limited or unavailable. GitHub's own profile is the authoritative source for contribution activity.</sub>
 
-## `09 / CONNECT WITH ME`
+## `09 / CONNECT`
 
-\<div align="center">
+<div align="center">
 
 **LET'S BUILD SOMETHING INTERESTING.**
 
-\<a href="[https://github.com/Kiran007734](https://github.com/Kiran007734)">
-\<img src="[https://img.shields.io/badge/GITHUB-39FF14?style=for-the-badge&logo=github&logoColor=39FF14&labelColor=050805](https://img.shields.io/badge/GITHUB-39FF14?style=for-the-badge\&logo=github\&logoColor=39FF14\&labelColor=050805)"/>
-\</a>
+<a href="https://github.com/Kiran007734">
+<img src="https://img.shields.io/badge/GITHUB-39FF14?style=for-the-badge&logo=github&logoColor=39FF14&labelColor=050805" alt="GitHub"/>
+</a>
 
-\<a href="[https://www.linkedin.com/in/kiran-raj-9410443ba/](https://www.linkedin.com/in/kiran-raj-9410443ba/)">
-\<img src="[https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/>
-\</a>
+<a href="https://www.linkedin.com/in/kiran-raj-9410443ba/">
+<img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>
 
-\<a href="[https://www.instagram.com/kiran__archer/](https://www.instagram.com/kiran__archer/)">
-\<img src="[https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white](https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge\&logo=instagram\&logoColor=white)"/>
-\</a>
+<a href="https://www.instagram.com/kiran__archer/">
+<img src="https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
+</a>
 
-\<a href="mailto\:kiranrajxarcher.200\@gmail.com">
-\<img src="[https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)"/>
-\</a>
+<a href="mailto:kiranrajxarcher.200@gmail.com">
+<img src="https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+</a>
 
-\<a href="tel:+919445438297">
-\<img src="[https://img.shields.io/badge/CALL-39FF14?style=for-the-badge&logo=phone&logoColor=39FF14&labelColor=050805](https://img.shields.io/badge/CALL-39FF14?style=for-the-badge\&logo=phone\&logoColor=39FF14\&labelColor=050805)"/>
-\</a>
+<a href="tel:+919445438297">
+<img src="https://img.shields.io/badge/PHONE-39FF14?style=for-the-badge&logo=phone&logoColor=39FF14&labelColor=050805" alt="Phone"/>
+</a>
 
-\</div>
+</div>
 
 ## `10 / END OF TRANSMISSION`
-
-\<div align="center">
 
 ```text
 ┌──────────────────────────────────────────────────────────────┐
 │                                                              │
-│   root@kiran:~$ echo "Thanks for exploring my workspace."    │
+│  kiran@github:~$ echo "Thanks for exploring my workspace."   │
 │                                                              │
-│   THINK. BUILD. EXPERIMENT. IMPROVE.                          │
+│  THINK. BUILD. EXPERIMENT. IMPROVE.                           │
 │                                                              │
-│   STATUS: ALWAYS LEARNING                                    │
-│   CONNECTION: ESTABLISHED                                    │
+│  STATUS: ALWAYS LEARNING                                     │
+│  CONNECTION: ESTABLISHED                                     │
 │                                                              │
-│   [ KEEP BUILDING ]                 [ END OF TRANSMISSION ]   │
-│                                                              │
+│  [ KEEP BUILDING ]                  [ END OF TRANSMISSION ]  │
 └──────────────────────────────────────────────────────────────┘
 ```
 
-\<img width="100%" src="[https://capsule-render.vercel.app/api?type=rect&color=0:020604,50:06200D,100:0B3D18&height=8&section=footer](https://capsule-render.vercel.app/api?type=rect\&color=0:020604,50:06200D,100:0B3D18\&height=8\&section=footer)" alt=""/>
+<div align="center">
 
-\<sub>ENGINEERED WITH CURIOSITY // KIRAN RAJ M // @Kiran007734\</sub>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:020604,50:06200D,100:0B3D18&height=8&section=footer" alt=""/>
 
-\</div>
+<sub>ENGINEERED WITH CURIOSITY // KIRAN RAJ M // @Kiran007734</sub>
 
+</div>
