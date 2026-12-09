@@ -39,13 +39,19 @@ AI / ML · full-stack development · Python · backend engineering
 
 ## `02 / TERMINAL PORTRAIT`
 
-<p align="center">
-  <img src="./assets/terminal-portrait-animated.gif" width="220" alt="Green dot-matrix terminal portrait of Kiran Raj M" />
-</p>
+<div align="center">
 
-<p align="center">
-  <code>PORTRAIT_RENDER_MODE: STATIC_RASTER // DOT_MATRIX: ENABLED</code>
-</p>
+<img
+  src="./assets/terminal-portrait.png"
+  width="420"
+  alt="Kiran Raj M — terminal-style portrait"
+/>
+
+<br/>
+
+<sub><code>PORTRAIT_RENDER_MODE: NEON TERMINAL // VISUAL SYSTEMS: ONLINE</code></sub>
+
+</div>
 
 ## `03 / CURRENTLY EXPLORING`
 
